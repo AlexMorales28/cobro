@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700500333535",
+    "project_id": "servicio-cobro-4f19d",
+    "storage_bucket": "servicio-cobro-4f19d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700500333535:android:74983436978bd5d1fa2a6a",
+        "android_client_info": {
+          "package_name": "com.example.servicio_cobro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlDtPBAnrjES3YlTwfljNOMuv2BkEYaKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
